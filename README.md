@@ -1,0 +1,2 @@
+# Kurdlingo1
+Kurdlingo
